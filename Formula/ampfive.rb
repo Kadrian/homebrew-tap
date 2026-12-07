@@ -1,9 +1,9 @@
 class Ampfive < Formula
   desc "Hierarchical todo list for the terminal: TUI and CLI in one binary"
   homepage "https://github.com/Kadrian/ampfive-cli"
-  url "https://github.com/Kadrian/ampfive-cli/releases/download/v0.1.2/ampfive-0.1.2-macos-arm64.tar.gz"
-  version "0.1.2"
-  sha256 "04f4e09a64dfa82fdba9a1618a34b3730d9d6ba6ff491370f351729b0817f95f"
+  url "https://github.com/Kadrian/ampfive-cli/releases/download/v0.1.3/ampfive-0.1.3-macos-arm64.tar.gz"
+  version "0.1.3"
+  sha256 "34b0952bb7c4c9149b30376b5d1abe86de2dd5b3cf5666084ff60e5ac70172bb"
   license "MIT"
 
   depends_on arch: :arm64
